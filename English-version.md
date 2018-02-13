@@ -2,6 +2,6 @@
  
 * [[Credits]]
 * [[Supported games]]
-* [[Insalling]]
+* [[Installing]]
 * [[Settings]]
 * [[Troubbleshouting]]
