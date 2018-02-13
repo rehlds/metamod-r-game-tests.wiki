@@ -1,3 +1,4 @@
-[[en]]
+| Tables        | Are           |
+| ------------- | ------------- |
+| [![](https://i.imgur.com/gWN4cg7.png)](ru)    | [![](https://i.imgur.com/deunjG9.png)](en) | 
 
-[[ru]]
