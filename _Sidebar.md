@@ -1,4 +1,4 @@
-# Quick nav
+# ![](https://i.imgur.com/ebyqBeJ.png) [[Quick nav|Home]]
 - ![](https://i.imgur.com/ItziiKg.png) [[Русская версия]]
   - [[Авторы]]
   - [[Поддерживаемые игры]]
