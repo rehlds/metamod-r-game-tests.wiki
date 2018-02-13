@@ -11,4 +11,4 @@
 [![](https://i.imgur.com/EZ612AQ.png)](https://plus.google.com/share?url=https://github.com/theAsmodai/metamod-r)
 [![](https://i.imgur.com/kvwxFNL.png)](http://www.livejournal.com/update.bml?subject=metamod-r&event=https://github.com/theAsmodai/metamod-r)
 [![](https://i.imgur.com/4CJlB8Y.png)](https://web.skype.com/share?url=https://github.com/theAsmodai/metamod-r)
-[![reddit]([Imgur](https://i.imgur.com/CYTpmdj.png))](https://reddit.com/submit?url=https://github.com/theAsmodai/metamod-r&title=metamod-r)
+[![](https://i.imgur.com/CYTpmdj.png)(https://reddit.com/submit?url=https://github.com/theAsmodai/metamod-r&title=metamod-r)
