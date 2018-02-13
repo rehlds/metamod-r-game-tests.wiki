@@ -1,12 +1,12 @@
 # Quick nav
-- ![](https://i.imgur.com/ItziiKg.png) Русская версия
+- ![](https://i.imgur.com/ItziiKg.png) [[Русская версия]]
   - [[Авторы]]
   - [[Поддерживаемые игры]]
   - [[Установка]]
   - [[Настройка]]
   - [[Устранение проблем]]
 
-- ![](https://i.imgur.com/rm67tUZ.png) English version
+- ![](https://i.imgur.com/rm67tUZ.png) [[English version]]
   - [[Credits]]
   - [[Supported games]]
   - [[Installing]]
