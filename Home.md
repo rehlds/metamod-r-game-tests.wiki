@@ -1,5 +1,12 @@
 # metamod-r
 
+
+***
+
+Перенесено в оригинальную  доку 
+
+***
+
 Metamod is a plugin/DLL manager that sits between the Half-Life Engine and an HL Game mod, allowing the dynamic loading/unloading of mod-like DLL plugins to add functionality to the HL server or game mod. Metamod-r is improved version of metamod.
 
 |HLDS  | ReHLDS |  OS | Download |    Docs  |
